@@ -1,4 +1,4 @@
-![build](https://github.com/visualon/skopeo-prebuild/actions/workflows/build.yml/badge.svg)
+[![build](https://github.com/containerbase/skopeo-prebuild/actions/workflows/build-push.yml/badge.svg?branch=main)](https://github.com/containerbase/skopeo-prebuild/actions/workflows/build-push.yml?query=branch%3Amain)
 ![GitHub release (latest SemVer)](https://img.shields.io/github/v/release/visualon/skopeo-prebuild)
 ![GitHub](https://img.shields.io/github/license/visualon/skopeo-prebuild)
 

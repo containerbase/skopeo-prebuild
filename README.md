@@ -18,6 +18,6 @@ zizmor .github/      # security audit of the GitHub workflows
 
 CI runs jactionlint and zizmor through mise in the `lint` job, and the commit hook runs them on staged workflow files.
 
-[^1]: https://github.com/containers/skopeo
+[^1]: <https://github.com/containers/skopeo>
 
-[^2]: https://github.com/containerbase/buildpack
+[^2]: <https://github.com/containerbase/buildpack>
